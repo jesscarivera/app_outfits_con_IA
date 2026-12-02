@@ -1,0 +1,16 @@
+Nombre del proyecto: App de Outfits con IA
+
+Problema:
+Muchas personas tienen ropa en su clóset pero no saben cómo combinarla,
+pierden tiempo eligiendo qué ponerse y no aprovechan la inspiración que
+guardan en sus tableros de Pinterest.
+
+Objetivo:
+Desarrollar una aplicación móvil que se conecte a los tableros de Pinterest
+del usuario y, con inteligencia artificial, le recomiende outfits combinando
+las prendas de su clóset virtual con el estilo de sus tableros.
+
+Descripción:
+El usuario registra sus prendas con fotos, conecta sus tableros de Pinterest
+y la IA le sugiere combinaciones acordes a su estilo. La app se lanzará en
+App Store y Google Play.
