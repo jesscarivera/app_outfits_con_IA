@@ -32,9 +32,10 @@
       stroke-linejoin: round;
     }
 
+    /* ---------- Presentación ---------- */
     .hero {
       text-align: center;
-      padding: 90px 20px;
+      padding: 80px 20px 50px;
       background: linear-gradient(180deg, var(--rosa), var(--crema));
     }
     .hero .iconos {
@@ -69,8 +70,86 @@
       box-shadow: 0 6px 18px rgba(230, 0, 35, 0.15);
     }
 
+    /* ---------- Secciones ---------- */
+    section { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+    h2 { text-align: center; font-size: 30px; margin-bottom: 14px; }
+    h2 span { color: var(--rojo); }
+    .subtitulo {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 30px;
+      font-size: 17px;
+    }
+
+    /* ---------- Beneficios ---------- */
+    .beneficios { display: flex; gap: 22px; flex-wrap: wrap; }
+    .tarjeta {
+      flex: 1;
+      min-width: 240px;
+      background: white;
+      border-radius: 24px;
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(230, 0, 35, 0.10);
+    }
+    .tarjeta .icono {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: var(--rosa);
+      color: var(--rojo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+    }
+    .tarjeta h3 { color: var(--rojo); margin-bottom: 8px; }
+
+    /* ---------- Banner tipo tablero Pinterest ---------- */
+    .tablero { column-count: 3; column-gap: 18px; }
+    .pin {
+      break-inside: avoid;
+      margin-bottom: 18px;
+      border-radius: 22px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: white;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+    .pin .pin-icono {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .pin small { font-weight: 400; opacity: 0.95; }
+
+    .alto-1 { min-height: 150px; }
+    .alto-2 { min-height: 210px; }
+    .alto-3 { min-height: 270px; }
+
+    .c1 { background: linear-gradient(160deg, #ff8fa3, #e60023); }
+    .c2 { background: linear-gradient(160deg, #ffc58f, #ff7a45); }
+    .c3 { background: linear-gradient(160deg, #c9a7ff, #7b4bd6); }
+    .c4 { background: linear-gradient(160deg, #8fe3c5, #2aa77b); }
+    .c5 { background: linear-gradient(160deg, #8fc8ff, #3b7de0); }
+    .c6 { background: linear-gradient(160deg, #ffd98f, #e0a216); }
+
     @media (max-width: 800px) {
+      .tablero { column-count: 2; }
       .hero h1 { font-size: 34px; }
+    }
+    @media (max-width: 500px) {
+      .tablero { column-count: 1; }
     }
   </style>
 </head>
@@ -83,6 +162,8 @@
     <symbol id="i-corazon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
     <symbol id="i-estrella" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
     <symbol id="i-marcador" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-cuadricula" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></symbol>
   </svg>
 
   <div class="hero">
@@ -103,6 +184,63 @@
       ¿Listo para dejar de pensar qué ponerte? Conoce la app y empieza a combinar
     </div>
   </div>
+
+  <!-- Banner: tablero de pines -->
+  <section>
+    <div class="tablero">
+      <div class="pin c1 alto-3">
+        <div class="pin-icono"><svg class="ic"><use href="#i-bolsa"/></svg></div>
+        Look elegante<small>Para una cena especial</small>
+      </div>
+      <div class="pin c3 alto-2">
+        <div class="pin-icono"><svg class="ic"><use href="#i-corazon"/></svg></div>
+        Street style<small>Casual con actitud</small>
+      </div>
+      <div class="pin c2 alto-1">
+        <div class="pin-icono"><svg class="ic"><use href="#i-etiqueta"/></svg></div>
+        Boho chic
+      </div>
+      <div class="pin c4 alto-2">
+        <div class="pin-icono"><svg class="ic"><use href="#i-estrella"/></svg></div>
+        Día de universidad<small>Cómodo y con estilo</small>
+      </div>
+      <div class="pin c5 alto-3">
+        <div class="pin-icono"><svg class="ic"><use href="#i-cuadricula"/></svg></div>
+        Clean girl<small>Básicos que combinan con todo</small>
+      </div>
+      <div class="pin c6 alto-1">
+        <div class="pin-icono"><svg class="ic"><use href="#i-marcador"/></svg></div>
+        Y2K
+      </div>
+    </div>
+  </section>
+
+  <!-- Por qué usarla + beneficios -->
+  <section>
+    <h2>¿Por qué usar <span>App de Outfits con IA</span>?</h2>
+    <p class="subtitulo">
+      Porque te ahorra tiempo al vestirte, te ayuda a aprovechar toda tu ropa
+      y convierte tu inspiración de Pinterest en outfits reales.
+    </p>
+
+    <div class="beneficios">
+      <div class="tarjeta">
+        <div class="icono"><svg class="ic"><use href="#i-reloj"/></svg></div>
+        <h3>Ahorra tiempo</h3>
+        <p>Recibe sugerencias de outfits en segundos, sin vaciar tu clóset.</p>
+      </div>
+      <div class="tarjeta">
+        <div class="icono"><svg class="ic"><use href="#i-etiqueta"/></svg></div>
+        <h3>Aprovecha tu ropa</h3>
+        <p>Combina prendas que ya tienes y que quizá habías olvidado.</p>
+      </div>
+      <div class="tarjeta">
+        <div class="icono"><svg class="ic"><use href="#i-marcador"/></svg></div>
+        <h3>Estilo personalizado</h3>
+        <p>La IA aprende del estilo de tus tableros de Pinterest.</p>
+      </div>
+    </div>
+  </section>
 
 </body>
 </html>
